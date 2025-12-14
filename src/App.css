@@ -1,0 +1,150 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    /* Gradien lembut */
+    background: linear-gradient(135deg, #f0f4f8 0%, #e0e7ee 100%); 
+}
+
+.App {
+    width: 100%;
+    max-width: 650px; /* Lebar lebih besar */
+    padding: 30px;
+    background: #ffffff;
+    /* Box shadow modern */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+    border-radius: 15px; /* Radius lebih besar */
+}
+
+.todo-container h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 25px;
+    font-size: 1.8em;
+    font-weight: 600;
+}
+
+/* --- Input Group Styling --- */
+.input-group {
+    display: flex;
+    margin-bottom: 30px;
+}
+
+.input-group input {
+    flex-grow: 1;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px 0 0 8px;
+    font-size: 16px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: #008080; /* Teal/Hijau Tosca */
+    box-shadow: 0 0 0 3px rgba(0, 128, 128, 0.2); 
+}
+
+.input-group button {
+    padding: 12px 20px;
+    background-color: #008080; /* Teal/Hijau Tosca */
+    color: white;
+    border: none;
+    border-radius: 0 8px 8px 0;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.2s ease-in-out; /* Transisi untuk hover */
+}
+
+.input-group button:hover {
+    background-color: #005f5f;
+    transform: translateY(-2px); /* Efek diangkat */
+    box-shadow: 0 4px 10px rgba(0, 128, 128, 0.3);
+}
+
+/* --- List Items Styling --- */
+.todo-list {
+    list-style: none;
+    padding: 0;
+}
+
+.todo-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    background-color: #fcfcfc;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.todo-item:hover {
+    background-color: #eff3f7; /* Highlight saat di-hover */
+}
+
+.todo-text {
+    flex-grow: 1;
+    font-size: 17px;
+    color: #444;
+}
+
+.actions button {
+    margin-left: 10px;
+    padding: 8px 15px;
+    border: none;
+    /* Bentuk pil (pill-shaped) */
+    border-radius: 20px; 
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: transform 0.2s, opacity 0.2s;
+}
+
+.actions button:hover {
+    opacity: 0.9;
+    transform: scale(1.05);
+}
+
+.edit-btn {
+    background-color: #ffda63; /* Kuning yang lebih lembut */
+    color: #333;
+}
+
+.delete-btn {
+    background-color: #dc3545;
+    color: white;
+}
+
+/* --- Edit Mode Styling --- */
+.edit-mode {
+    display: flex;
+    flex-grow: 1;
+}
+
+.edit-mode input {
+    flex-grow: 1;
+    padding: 8px;
+    margin-right: 10px;
+    border: 1px solid #008080;
+    border-radius: 6px;
+}
+
+.save-btn {
+    background-color: #28a745;
+    color: white;
+    border-radius: 20px;
+}
+
+/* --- Pesan Kosong --- */
+.empty-message {
+    text-align: center;
+    color: #888;
+    padding: 30px;
+    font-style: italic;
+}
